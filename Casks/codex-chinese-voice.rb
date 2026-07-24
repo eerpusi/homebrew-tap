@@ -1,6 +1,6 @@
 cask "codex-chinese-voice" do
-  version "0.1.2"
-  sha256 "3b8471d2ffc0fd79ab37dfadd2922ebf96a7145ff376e5c0c58416a2adc4770c"
+  version "0.1.3"
+  sha256 "daf1e3b81df0bb3ab9559d0c781d0e5ff3577901d19a5997bd228cca1e5af1d4"
   url "https://github.com/eerpusi/CodexChineseVoice/releases/download/v#{version}/CodexChineseVoice-macos.zip"
   name "CodexChineseVoice"
   desc "Chinese voice input for the Codex macOS app"
